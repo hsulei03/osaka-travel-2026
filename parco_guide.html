@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🏢 心齋橋 PARCO 樓層全拆解與逛街全攻略 🛍️｜大阪自由行</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Zen+Maru+Gothic:wght@400;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-cream: #fffdf5;
+      --card-bg: #ffffff;
+      --primary-pink: #ff85a2;
+      --soft-yellow: #fef08a;
+      --soft-blue: #bae6fd;
+      --soft-green: #bbf7d0;
+      --accent-purple: #c084fc;
+      --text-dark: #374151;
+      --border-pink: #fbcfe8;
+      --shadow-pink: rgba(255, 133, 162, 0.2);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Zen Maru Gothic', 'Fredoka', sans-serif;
+      background-color: var(--bg-cream);
+      color: var(--text-dark);
+      line-height: 1.6;
+      padding-bottom: 80px;
+      background-image: radial-gradient(#fecdd3 1.5px, transparent 1.5px);
+      background-size: 24px 24px;
+    }
+
+    /* Header Banner */
+    .hero-header {
+      background: linear-gradient(135deg, #ec4899 0%, #f472b6 40%, #a855f7 100%);
+      padding: 45px 20px 35px;
+      text-align: center;
+      color: #ffffff;
+      border-bottom: 6px dashed #ffffff;
+      box-shadow: 0 8px 25px rgba(236, 72, 153, 0.35);
+      border-radius: 0 0 35px 35px;
+      position: relative;
+    }
+
+    .hero-avatar {
+      font-size: 3.2rem;
+      margin-bottom: 8px;
+      animation: float 2.5s ease-in-out infinite;
+      display: inline-block;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+
+    .hero-title {
+      font-size: 2.2rem;
+      font-weight: 900;
+      text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.2);
+      margin-bottom: 8px;
+    }
+
+    .hero-subtitle {
+      font-size: 1.1rem;
+      font-weight: 700;
+      opacity: 0.95;
+      margin-bottom: 20px;
+    }
+
+    .nav-top-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #ffffff;
+      color: #be185d;
+      padding: 10px 22px;
+      border-radius: 30px;
+      font-size: 1rem;
+      font-weight: 900;
+      text-decoration: none;
+      box-shadow: 3px 3px 0px #831843;
+      transition: all 0.2s ease;
+    }
+
+    .nav-top-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 5px 5px 0px #831843;
+      background: #fef08a;
+      color: #854d0e;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 25px 16px;
+    }
+
+    /* Skybridge Tip Banner */
+    .skybridge-card {
+      background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+      border: 3px solid #93c5fd;
+      border-radius: 24px;
+      padding: 22px;
+      margin-bottom: 30px;
+      box-shadow: 4px 4px 0px #3b82f6;
+    }
+
+    .skybridge-title {
+      font-size: 1.25rem;
+      font-weight: 900;
+      color: #1e40af;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .skybridge-body {
+      font-size: 1rem;
+      color: #1e3a8a;
+      font-weight: 700;
+      line-height: 1.7;
+    }
+
+    .skybridge-badge {
+      background: #3b82f6;
+      color: #ffffff;
+      padding: 3px 10px;
+      border-radius: 12px;
+      font-size: 0.85rem;
+      font-weight: 900;
+    }
+
+    /* Filter Bar */
+    .filter-bar {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 30px;
+    }
+
+    .filter-btn {
+      background: #ffffff;
+      border: 2px solid #fbcfe8;
+      color: #831843;
+      padding: 8px 18px;
+      border-radius: 20px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 900;
+      cursor: pointer;
+      box-shadow: 3px 3px 0px #f472b6;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn:hover, .filter-btn.active {
+      background: #be185d;
+      color: #ffffff;
+      border-color: #be185d;
+      box-shadow: 3px 3px 0px #831843;
+    }
+
+    /* Floor Grid & Cards */
+    .floor-list {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .floor-card {
+      background: var(--card-bg);
+      border: 3px solid #fecdd3;
+      border-radius: 24px;
+      padding: 22px;
+      box-shadow: 4px 4px 0px #f472b6;
+      transition: all 0.2s ease;
+    }
+
+    .floor-card:hover {
+      transform: translateY(-2px);
+    }
+
+    .floor-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 2.5px dashed #fecdd3;
+      padding-bottom: 12px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .floor-badge {
+      background: #be185d;
+      color: #ffffff;
+      font-size: 1.15rem;
+      font-weight: 900;
+      padding: 6px 16px;
+      border-radius: 18px;
+      box-shadow: 2px 2px 0px #831843;
+    }
+
+    .floor-title {
+      font-size: 1.2rem;
+      font-weight: 900;
+      color: #831843;
+    }
+
+    .floor-category-tag {
+      background: #fef08a;
+      color: #854d0e;
+      font-size: 0.85rem;
+      font-weight: 900;
+      padding: 4px 12px;
+      border-radius: 14px;
+      border: 1.5px solid #eab308;
+    }
+
+    .store-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .store-tag {
+      background: #fcf4ff;
+      color: #6b21a8;
+      border: 1.5px solid #e9d5ff;
+      padding: 6px 14px;
+      border-radius: 12px;
+      font-size: 0.95rem;
+      font-weight: 900;
+    }
+
+    .store-tag.hot {
+      background: #fff1f2;
+      color: #be123c;
+      border-color: #fecdd3;
+    }
+
+    .floor-desc {
+      font-size: 0.98rem;
+      color: #4b5563;
+      font-weight: 700;
+      line-height: 1.7;
+    }
+
+    .dad-alert {
+      background: #f0fdf4;
+      border: 2px dashed #4ade80;
+      border-radius: 16px;
+      padding: 12px 16px;
+      margin-top: 14px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: #166534;
+    }
+
+    .footer {
+      text-align: center;
+      color: #9d174d;
+      font-size: 0.95rem;
+      font-weight: 900;
+      margin-top: 50px;
+    }
+
+    @media (max-width: 640px) {
+      .hero-title {
+        font-size: 1.6rem;
+      }
+      .floor-header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Header -->
+  <div class="hero-header">
+    <div class="hero-avatar">🏢 🛍️ 🤖 🍻</div>
+    <h1 class="hero-title">心齋橋 PARCO 全樓層拆解攻略</h1>
+    <div class="hero-subtitle">依據 @sleepycat9898 創作者影片精華 ＆ 官方門市完整校對</div>
+    <a href="index.html" class="nav-top-btn">⬅️ 返回 2026 大阪自由行主行程 (index.html)</a>
+  </div>
+
+  <div class="container">
+
+    <!-- Skybridge Highlight Box -->
+    <div class="skybridge-card">
+      <div class="skybridge-title">
+        🌉 獨家密技：PARCO ↔ 大丸心齋橋 9F 天橋直通！
+        <span class="skybridge-badge">重要路線資訊</span>
+      </div>
+      <div class="skybridge-body">
+        許多遊客以為寶可夢中心在 PARCO 樓上，經實體校對：<b>寶可夢中心 (Pokémon Center Osaka DX & Café) 實際位於隔壁【大丸心齋橋本館 9F】</b>！<br>
+        💡 <b>順路逛法</b>：在 PARCO 6F 逛完哥吉拉、卡普空、吉卜力與吉伊卡哇後，直接搭電梯上 <b>PARCO 9F 走連通空橋</b>，1 分鐘就能無縫穿梭至大丸 9F 寶可夢中心！
+      </div>
+    </div>
+
+    <!-- Category Filter Bar -->
+    <div class="filter-bar">
+      <button class="filter-btn active" onclick="filterFloors('all')">🌈 全部樓層 (B2F-14F)</button>
+      <button class="filter-btn" onclick="filterFloors('anime')">🤖 6F 動漫專區 (必逛)</button>
+      <button class="filter-btn" onclick="filterFloors('food')">🍻 B2F 霓虹美食街</button>
+      <button class="filter-btn" onclick="filterFloors('fashion')">👟 1F-5F 潮牌與鞋款</button>
+      <button class="filter-btn" onclick="filterFloors('life')">🏡 7F-10F 生活雜貨 (無印/Hands)</button>
+      <button class="filter-btn" onclick="filterFloors('dining')">🥩 12F-13F 主題餐廳</button>
+    </div>
+
+    <!-- Floor List Cards (Ordered B2F -> 14F) -->
+    <div class="floor-list">
+
+      <!-- B2F -->
+      <div class="floor-card" data-cat="food">
+        <div class="floor-header">
+          <div style="display:flex; align-items:center; gap:12px;">
+            <span class="floor-badge">B2F</span>
+            <span class="floor-title">心斎橋ネオン食堂街 (霓虹美食夜市街)</span>
+          </div>
+          <span class="floor-category-tag">深夜美食 & 酒食聚會</span>
+        </div>
+        <div class="store-tags">
+          <span class="store-tag hot">🍷 赤白 KO HAKU (法式平價鐵板)</span>
+          <span class="store-tag hot">🐙 踊りたこ (整隻小章魚燒)</span>
+          <span class="store-tag">🍜 心斎橋 汁なし担々麺</span>
+          <span class="store-tag">🍺 特色居酒屋 & 立飲酒吧 (25+家)</span>
+        </div>
+        <div class="floor-desc">
+          結合昭和懷舊美學與現代霓虹視覺的地下美食街！營業至深夜 23:00，非常適合夜晚逛完心齋橋後享用宵夜與小酌。必吃「赤白 KO HAKU」的法式大根蘿蔔佐松露醬！
+        </div>
+      </div>
+
+      <!-- B1F -->
+      <div class="floor-card" data-cat="life">
+        <div class="floor-header">
+          <div style="display:flex; align-items:center; gap:12px;">
+            <span class="floor-badge">B1F</span>
+            <span class="floor-title">心斎橋 Market (保養美妝、輕食甜點與生鮮雜貨)</span>
+          </div>
+          <span class="floor-category-tag">美妝香氛 & 地下連通街</span>
+        </div>
+        <div class="store-tags">
+          <span class="store-tag hot">🌸 AUX PARADIS (質感香水護手霜)</span>
+          <span class="store-tag">🛒 成城石井 (高品質進口超市)</span>
+          <span class="store-tag">🍵 Maccha House 抹茶館</span>
+        </div>
+        <div class="floor-desc">
+          地下捷運站直通層！有日本人氣護手霜品牌 AUX PARADIS，以及成城石井超市，隨手採買伴手禮與飲料零食非常方便。
+        </div>
+      </div>
+
+      <!-- 1F -->
+      <div class="floor-card" data-cat="fashion">
+        <div class="floor-header">
+          <div style="display:flex; align-items:center; gap:12px;">
+            <span class="floor-badge">1F</span>
+            <span class="floor-title">LUXURY & FASHION (國際名品與時尚精品)</span>
+          </div>
+          <span class="floor-category-tag">國際時裝精品</span>
+        </div>
+        <div class="store-tags">
+          <span class="store-tag hot">👗 Sacai</span>
+          <span class="store-tag">👜 Maison Margiela</span>
+          <span class="store-tag">👑 Vivienne Westwood</span>
+          <span class="store-tag">💎 Tiffany & Co.</span>
+        </div>
+        <div class="floor-desc">
+          一樓正門進入的高端奢華時裝專區，擁有日本設計大師 Sacai 與 Maison Margiela 旗艦門市。
+        </div>
+      </div>
+
+      <!-- 2F -->
+      <div class="floor-card" data-cat="fashion">
+        <div class="floor-header">
+          <div style="display:flex; align-items:center; gap:12px;">
+            <span class="floor-badge">2F</span>
+            <span class="floor-title">MODE & SHOES (日系指標潮牌與經典鞋款)</span>
+          </div>
+          <span class="floor-category-tag">日系潮牌 & 2F連通空橋</span>
+        </div>
+        <div class="store-tags">
+          <span class="store-tag hot">🐯 Onitsuka Tiger 鬼塚虎 (旗艦店)</span>
+          <span class="store-tag hot">👗 STUDIOUS (日系選品店)</span>
+          <span class="store-tag">🖤 COMME des GARÇONS</span>
+          <span class="store-tag">褶皺 ISSEY MIYAKE</span>
+        </div>
+        <div class="floor-desc">
+          潮流控必逛！鬼塚虎心齋橋旗艦門市款式極齊全，包含頂級 NIPPON MADE 日本製系列；STUDIOUS 則集合眾多日系設計師品牌。本樓層設有直通大丸百貨 2F 的天橋通道。
+        </div>
+      </div>
+
+      <!-- 3F -->
+      <div class="floor-card" data-cat="fashion">
+        <div class="floor-header">
+          <div style="display:flex; align-items:center; gap:12px;">
+            <span class="floor-badge">3F</span>
+            <span class="floor-title">ELEGANCE & DESIGNS (輕奢時尚與包款配件)</span>
+          </div>
+          <span class="floor-category-tag">輕奢包款 & 服飾</span>
+        </div>
+        <div class="store-tags">
+          <span class="store-tag hot">🔷 BAO BAO ISSEY MIYAKE</span>
+          <span class="store-tag">🇫🇷 A.P.C.</span>
+          <span class="store-tag">👜 Samantha Thavasa</span>
+        </div>
+        <div class="floor-desc">
+          主打極具質感的法式與日式輕奢配件，包含深受喜愛的 BAO BAO 積木包與 A.P.C. 簡約服飾。
+        </div>
+      </div>
+
+      <!-- 4F -->
+      <div class="floor-card" data-cat="fashion">
+        <div class="floor-header">
+          <div style="display:flex; align-items:center; gap:12px;">
+            <span class="floor-badge">4F</span>
+            <span class="floor-title">JAPANESE FASHION (日系質感女裝與生活風格)</span>
+          </div>
+          <span class="floor-category-tag">日系質感服飾</span>
+        </div>
+        <div class="store-tags">
+          <span class="store-tag hot">🇯🇵 UNITED TOKYO</span>
+          <span class="store-tag">🌿 PUBLIC TOKYO</span>
+          <span class="store-tag">👗 獨立日系女裝選品</span>
+        </div>
+        <div class="floor-desc">
+          主打 100% 日本製的高品質日系極簡與都會風格服飾，剪裁俐落細緻。
+        </div>
+      </div>
+
+      <!-- 5F -->
+      <div class="floor-card" data-cat="fashion">
+        <div class="floor-header">
+          <div style="display:flex; align-items:center; gap:12px;">
+            <span class="floor-badge">5F</span>
+            <span class="floor-title">URBAN & CASUAL (潮流街頭與時尚男裝)</span>
+          </div>
+          <span class="floor-category-tag">休閒潮流 & 男裝</span>
+        </div>
+        <div class="store-tags">
+          <span class="store-tag hot">👕 BEAMS 特選展售區</span>
+          <span class="store-tag">🧥 Journal Standard</span>
+          <span class="store-tag">🎒 潮流生活雜貨</span>
+        </div>
+        <div class="floor-desc">
+          美式休閒與日系街頭男裝重鎮，適合挑選高質感 T-shirt、夾克與日常休閒單品。
+        </div>
+      </div>
+
+      <!-- 6F -->
+      <div class="floor-card" data-cat="anime" style="border: 3px solid #f472b6; background: #fff5f7;">
+        <div class="floor-header">
+          <div style="display:flex; align-items:center; gap:12px;">
+            <span class="floor-badge" style="background:#dc2626;">6F</span>
+            <span class="floor-title" style="color:#991b1b;">POP CULTURES (動漫次文化殿堂 — 核心必逛)</span>
+          </div>
+          <span class="floor-category-tag" style="background:#fecdd3; color:#9f1239;">⭐️ 全館最熱門親子樓層</span>
+        </div>
+        <div class="store-tags">
+          <span class="store-tag hot">🦖 Godzilla Store Osaka (哥吉拉直營專賣店)</span>
+          <span class="store-tag hot">🎮 Capcom Store (卡普空: 魔物獵人/生化危機)</span>
+          <span class="store-tag hot">🍃 橡子共和國 (吉卜力龍貓)</span>
+          <span class="store-tag hot">🐥 Chiikawa Land (吉伊卡哇)</span>
+          <span class="store-tag">🖍️ 蠟筆小新官方專賣店</span>
+          <span class="store-tag">🦸 超人力霸王 M78</span>
+          <span class="store-tag">🐶 史努比 / 🐻 拉拉熊</span>
+          <span class="store-tag">🧱 LEGO Store 樂高旗艦店</span>
+        </div>
+        <div class="floor-desc">
+          <b>PARCO 的靈魂樓層！</b>集結全日本最夯動漫與遊戲直營專賣店。擁有全日本唯一的哥吉拉官方直營店，門口設有巨大的立體哥吉拉頭像可合照！
+        </div>
+        <div class="dad-alert">
+          💡 <b>爸爸愛的提醒</b>：逛完了 PARCO 6F 的哥吉拉與吉卜力後，搭電梯上 <b>9F 走連通天橋</b> 過去隔壁大丸百貨 9F，即可無縫接軌逛<b>寶可夢中心 (Pokémon Center Osaka DX & Café)</b>！
+        </div>
+      </div>
+
+      <!-- 7F -->
+      <div class="floor-card" data-cat="life">
+        <div class="floor-header">
+          <div style="display:flex; align-items:center; gap:12px;">
+            <span class="floor-badge">7F</span>
+            <span class="floor-title">MUJI 無印良品 (關西旗艦規模專櫃)</span>
+          </div>
+          <span class="floor-category-tag">生活家居 & 餐飲</span>
+        </div>
+        <div class="store-tags">
+          <span class="store-tag hot">🏡 無印良品 關西旗艦門市</span>
+          <span class="store-tag">☕ Café&Meal MUJI 餐廳</span>
+        </div>
+        <div class="floor-desc">
+          整層樓超大型無印良品專賣店！商品線極為齊全，包含服飾、保養品、文具、居家用品與零食，並附設輕食餐廳。
+        </div>
+      </div>
+
+      <!-- 8F -->
+      <div class="floor-card" data-cat="life">
+        <div class="floor-header">
+          <div style="display:flex; align-items:center; gap:12px;">
+            <span class="floor-badge">8F</span>
+            <span class="floor-title">SILO & OUTDOOR (戶外機能與運動潮流)</span>
+          </div>
+          <span class="floor-category-tag">露營戶外 & 運動</span>
+        </div>
+        <div class="store-tags">
+          <span class="store-tag hot">🛹 Murasaki Sports (滑板戶外選品)</span>
+          <span class="store-tag">🏔️ Snow Peak</span>
+          <span class="store-tag">⛺ Columbia / Logos</span>
+        </div>
+        <div class="floor-desc">
+          戶外愛好者專區，收錄 Murasaki Sports 的休閒機能鞋款，以及 Snow Peak、Columbia 等露營戶外品牌。
+        </div>
+      </div>
+
+      <!-- 9F-10F -->
+      <div class="floor-card" data-cat="life">
+        <div class="floor-header">
+          <div style="display:flex; align-items:center; gap:12px;">
+            <span class="floor-badge">9F-10F</span>
+            <span class="floor-title">Hands (原東急手創館 — 雙層門市)</span>
+          </div>
+          <span class="floor-category-tag">文具雜貨 & 9F連通空橋</span>
+        </div>
+        <div class="store-tags">
+          <span class="store-tag hot">✂️ Hands 日系文具手帳</span>
+          <span class="store-tag">🎒 質感包款與旅行雜貨</span>
+          <span class="store-tag">🌉 9F 直通大丸寶可夢中心空橋</span>
+        </div>
+        <div class="floor-desc">
+          跨越兩層樓的大型 Hands！有極豐富的日系精緻文具、手帳貼紙、行李箱包款與手作工具。<b>9F 設有通往大丸 9F 寶可夢中心的空橋</b>。
+        </div>
+      </div>
+
+      <!-- 12F-13F -->
+      <div class="floor-card" data-cat="dining">
+        <div class="floor-header">
+          <div style="display:flex; align-items:center; gap:12px;">
+            <span class="floor-badge">12F-13F</span>
+            <span class="floor-title">PARCO DINING & CINEMA (景觀主題餐廳街與影城)</span>
+          </div>
+          <span class="floor-category-tag">正餐大餐 & 影城</span>
+        </div>
+        <div class="store-tags">
+          <span class="store-tag hot">🥩 日式高檔燒肉專門店</span>
+          <span class="store-tag">🍣 頑固壽司 (Ganko)</span>
+          <span class="store-tag">🎬 Aeon Cinema 永旺影城 (12F)</span>
+        </div>
+        <div class="floor-desc">
+          氣氛優雅的景觀餐廳街（御堂筋 Dining），提供日式精緻燒肉、壽司與天婦羅定食，環境舒適適合全家聚餐。
+        </div>
+      </div>
+
+      <!-- 14F -->
+      <div class="floor-card" data-cat="life">
+        <div class="floor-header">
+          <div style="display:flex; align-items:center; gap:12px;">
+            <span class="floor-badge">14F</span>
+            <span class="floor-title">PARCO EVENT HALL & SPACE 14 (展演與劇場空間)</span>
+          </div>
+          <span class="floor-category-tag">特展與多功能劇場</span>
+        </div>
+        <div class="store-tags">
+          <span class="store-tag">🎭 SPACE 14 劇場</span>
+          <span class="store-tag">🖼️ 動漫藝術期間限定特展</span>
+        </div>
+        <div class="floor-desc">
+          頂樓的藝文與展覽空間，經常舉辦人氣動漫展、畫展與限定快閃活動。
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer">
+      🏢 心齋橋 PARCO 樓層全拆解指南 ｜ 2026 大阪冒險之旅 🌸
+    </div>
+
+  </div>
+
+  <script>
+    function filterFloors(category) {
+      // Update active button state
+      const buttons = document.querySelectorAll('.filter-btn');
+      buttons.forEach(btn => btn.classList.remove('active'));
+      event.target.classList.add('active');
+
+      // Filter floor cards
+      const cards = document.querySelectorAll('.floor-card');
+      cards.forEach(card => {
+        if (category === 'all') {
+          card.style.display = 'block';
+        } else {
+          const cardCat = card.getAttribute('data-cat');
+          if (cardCat === category) {
+            card.style.display = 'block';
+          } else {
+            card.style.display = 'none';
+          }
+        }
+      });
+    }
+  </script>
+</body>
+</html>

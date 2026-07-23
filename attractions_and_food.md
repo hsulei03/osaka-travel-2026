@@ -30,12 +30,16 @@
 
 ---
 
-## 👟 心齋橋 / 大阪買鞋地標指南 (Shoes Shopping Guide)
+## 👟 心齋橋 / 大阪購物與買鞋地標指南 (Shopping & Shoes Guide)
 
-> 💡 *來源參考自創作者 @_adamstian (田田) 的心齋橋 PARCO 推薦與熱門球鞋地圖*
+> 💡 *來源參考自創作者 @_adamstian (田田) 與 @sleepycat9898 (睡在京都的貓) 的心齋橋 PARCO 樓層全拆解與購物地圖*
 
-1. **心齋橋 PARCO**：
-   * 潮牌設計師服飾、B1F/B2F 美食街、連通大丸百貨。8F 含有運動潮流選品店（如 Murasaki Sports）。
+1. **心齋橋 PARCO (樓層亮點拆解)**：
+   * **6F POP CULTURES (動漫殿堂)**：Pokémon Center / Café、吉卜力橡子共和國、Godzilla Store (哥吉拉專賣店)、Capcom Store、Jump Shop、Lego Store（**親子必逛重點**）。
+   * **B2F 心斎橋ネオン食堂街**：懷舊霓虹美學美食街，集結特色居酒屋、拉麵、小酒館與深夜美食。
+   * **1F–5F 潮流/時尚**：Sacai, Maison Margiela, Vivienne Westwood, Onitsuka Tiger (鬼塚虎), STUDIOUS 日系選品。
+   * **7F MUJI / 9F–10F Hands**：齊全的無印良品與 Hands 生活雜貨選品。
+   * **8F 戶外潮流**：Murasaki Sports 戶外機能與休閒鞋款選品店。
 2. **New Balance 心齋橋旗艦店**：
    * 西日本最大直營旗艦店（B1~3F），極為齊全的 Made in USA/UK 英美製頂級鞋款與限量配色。
 3. **atmos 心齋橋店**：

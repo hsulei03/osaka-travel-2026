@@ -30,8 +30,9 @@
 * **19:15 - 21:30**：👟 **【心齋橋 ＋ 道頓堀夜間逛街巡禮】**：
   * 📸 **道頓堀固力果跑跑人招牌** (Glico Sign)：
     * 📍 **Google Maps 地址**：〒542-0071 大阪府大阪市中央区道頓堀 1 丁目 1-3
-  * 🛍️ **心齋橋 PARCO (6F 親子動漫特區)** ➔ 👕 **niko and... 心齋橋店**：
-    * 💡 **💙 👨‍👧‍👦 爸爸愛的提醒**：逛街第一站建議先帶孩子上 PARCO 6F！這裡集結哥吉拉 (Godzilla)、吉卜力橡子共和國、Capcom 與樂高專賣店，讓小孩先玩開心，爸媽再逛服飾與潮牌！
+  * 🛍️ **心齋橋 PARCO (樓層拆解重點)** ➔ 🛍️ **大丸心齋橋本館 9F (寶可夢中心)** ➔ 👕 **niko and... 心齋橋店**：
+    * 💡 **🎥 影片參考**：[12_Shinsaibashi_PARCO_Floor_Guide.md](file:///C:/Users/lei.hsu/antigravity-workspace/osaka-travel-plan/video_analyses/12_Shinsaibashi_PARCO_Floor_Guide.md)
+    * 💡 **💙 👨‍👧‍👦 爸爸愛的提醒**：逛街第一站建議帶孩子直奔 **PARCO 6F**（集結哥吉拉、吉卜力橡子共和國、Capcom、吉伊卡哇與樂高）！逛完後搭電梯上 9F 走**連通空橋** 1 分鐘直接穿過去隔壁 **大丸心齋橋 9F 寶可夢中心 (Pokémon Center Osaka DX & Café)**！爸媽隨後可逛 PARCO 1F-5F 潮牌 (Sacai, Onitsuka Tiger)，夜間宵夜可至 B2F 霓虹食堂街！
   * 👟 **New Balance 心齋橋旗艦店** (西日本最大直營店) / 👟 **atmos 心齋橋店**：
     * 📍 **Google Maps 地址**：〒542-0085 大阪府大阪市中央区心斎橋筋 1 丁目 4-29
 * **21:30**：搭地鐵御堂筋線/堺筋線返回 OMO7 大阪休息。

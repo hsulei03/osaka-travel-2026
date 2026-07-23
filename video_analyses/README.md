@@ -19,6 +19,7 @@
 | **09** | [09_Essential_Japan_Travel_Apps.md](file:///C:/Users/lei.hsu/antigravity-workspace/osaka-travel-plan/video_analyses/09_Essential_Japan_Travel_Apps.md) | **2026 日本自由行 5 大必備 App** (Tabelog, Kuli Kuli, tenki.jp, USJ, mymizu) |
 | **10** | [10_Hsuxu_Finance_Video.md](file:///C:/Users/lei.hsu/antigravity-workspace/osaka-travel-plan/video_analyses/10_Hsuxu_Finance_Video.md) | **下班經濟學 謝富旭** (財經與投資策略分析) |
 | **11** | [11_Umeda_Shopping_Guide_EP2.md](file:///C:/Users/lei.hsu/antigravity-workspace/osaka-travel-plan/video_analyses/11_Umeda_Shopping_Guide_EP2.md) | **大阪梅田逛街攻略 EP2 心甜 Christy** (梅田東區7大百貨/動漫IP/扭蛋一番賞/章魚燒市集) |
+| **12** | [12_Shinsaibashi_PARCO_Floor_Guide.md](file:///C:/Users/lei.hsu/antigravity-workspace/osaka-travel-plan/video_analyses/12_Shinsaibashi_PARCO_Floor_Guide.md) | **心齋橋 PARCO 樓層全拆解 睡在京都的貓** (6F動漫特區/B2F霓虹食堂街/潮牌精品樓層懶人包) |
 
 ---
 
