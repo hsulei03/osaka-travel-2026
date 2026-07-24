@@ -30,9 +30,9 @@
 * **19:15 - 21:30**：👟 **【心齋橋 ＋ 道頓堀夜間逛街巡禮】**：
   * 📸 **道頓堀固力果跑跑人招牌** (Glico Sign)：
     * 📍 **Google Maps 地址**：〒542-0071 大阪府大阪市中央区道頓堀 1 丁目 1-3
-  * 🛍️ **心齋橋 PARCO (樓層拆解重點)** ➔ 🛍️ **大丸心齋橋本館 9F (寶可夢中心)** ➔ 👕 **niko and... 心齋橋店**：
-    * 💡 **🎥 影片參考**：[12_Shinsaibashi_PARCO_Floor_Guide.md](file:///C:/Users/lei.hsu/antigravity-workspace/osaka-travel-plan/video_analyses/12_Shinsaibashi_PARCO_Floor_Guide.md)
-    * 💡 **💙 👨‍👧‍👦 爸爸愛的提醒**：逛街第一站建議帶孩子直奔 **PARCO 6F**（集結哥吉拉、吉卜力橡子共和國、Capcom、吉伊卡哇與樂高）！逛完後搭電梯上 9F 走**連通空橋** 1 分鐘直接穿過去隔壁 **大丸心齋橋 9F 寶可夢中心 (Pokémon Center Osaka DX & Café)**！爸媽隨後可逛 PARCO 1F-5F 潮牌 (Sacai, Onitsuka Tiger)，夜間宵夜可至 B2F 霓虹食堂街！
+  * 🛍️ **心齋橋 PARCO (樓層拆解重點)** ➔ 🛍️ **大丸心齋橋本館 9F (寶可夢中心 / ACE Luggage)** ➔ 👕 **niko and... 心齋橋店**：
+    * 💡 **🎥 影片參考**：[12_Shinsaibashi_PARCO_Floor_Guide.md](file:///C:/Users/lei.hsu/antigravity-workspace/osaka-travel-plan/video_analyses/12_Shinsaibashi_PARCO_Floor_Guide.md) ｜ [13_ACE_Luggage_Jolly2_Guide.md](file:///C:/Users/lei.hsu/antigravity-workspace/osaka-travel-plan/video_analyses/13_ACE_Luggage_Jolly2_Guide.md)
+    * 💡 **💙 👨‍👧‍👦 爸爸愛的提醒與 ACE 看箱秘技**：逛街第一站建議帶孩子直奔 **PARCO 6F**（哥吉拉/吉卜力/Capcom/吉伊卡哇/樂高）！逛完後搭電梯上 9F，可先在 **PARCO 9F Hands** 試推 **ACE Jolly2 可擴充行李箱**實品；隨後走 **9F 連通空橋** 1 分鐘直接穿過去隔壁 **大丸心齋橋 9F 寶可夢中心 (Pokémon Center Osaka DX & Café)** 與大丸 9F ACE 專櫃（憑護照拿 5% 折價與退稅）！爸媽隨後可逛 PARCO 1F-5F 潮牌，夜間宵夜至 B2F 霓虹食堂街！
   * 👟 **New Balance 心齋橋旗艦店** (西日本最大直營店) / 👟 **atmos 心齋橋店**：
     * 📍 **Google Maps 地址**：〒542-0085 大阪府大阪市中央区心斎橋筋 1 丁目 4-29
 * **21:30**：搭地鐵御堂筋線/堺筋線返回 OMO7 大阪休息。
@@ -68,7 +68,7 @@
   * 💡 **精彩亮點**：享用高質感超值的燒肉商業午餐套餐！
 * **14:00 - 18:30**：🛍️ **【梅田不走回頭路：西區 ➔ 東區雙精華大逛街】**：
   * **第一階段（梅田西區/中央）**：
-    * 🏬 **KITTE 大阪** ➔ 🛍️ **大丸百貨梅田店 (13F 任天堂/寶可夢)** ➔ 💄 **LUCUA 1100 (3F 關西最大 @cosme 旗艦店)**
+    * 🏬 **KITTE 大阪** ➔ 🛍️ **大丸百貨梅田店 (13F 任天堂/寶可夢 & 8F ACE 行李箱專櫃)** ➔ 💄 **LUCUA 1100 (3F 關西最大 @cosme 旗艦店)**
   * **第二階段（梅田東區經典巡禮 — 參考心甜影片精華）**：
     * 🏬 **阪急百貨 本館** (先憑護照到服務台拿 5% 優惠券！B1 買 GRAND Calbee 厚切洋芋片/Baton d'or 黃金棒伴手禮)
       * 📍 **Google Maps 地址**：〒530-8350 大阪府大阪市北区角田町 8-7
