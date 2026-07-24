@@ -22,6 +22,7 @@
 | **12** | [12_Shinsaibashi_PARCO_Floor_Guide.md](file:///C:/Users/lei.hsu/antigravity-workspace/osaka-travel-plan/video_analyses/12_Shinsaibashi_PARCO_Floor_Guide.md) | **心齋橋 PARCO 樓層全拆解 睡在京都的貓** (6F動漫特區/B2F霓虹食堂街/潮牌精品樓層懶人包) |
 | **13** | [13_ACE_Luggage_Jolly2_Guide.md](file:///C:/Users/lei.hsu/antigravity-workspace/osaka-travel-plan/video_analyses/13_ACE_Luggage_Jolly2_Guide.md) | **ACE Jolly2 可擴充行李箱** (日本第一包袋品牌 ACE/海外限定擴充型號與大阪專櫃地圖) |
 | **14** | [14_Canele_du_JAPON_Guide.md](file:///C:/Users/lei.hsu/antigravity-workspace/osaka-travel-plan/video_analyses/14_Canele_du_JAPON_Guide.md) | **カヌレ堂 CANELÉ du JAPON 長堀橋店** (大阪超人氣日系迷你可麗露外帶專賣店/順路採購點) |
+| **15** | [15_OMO7_Night_Event_Guide.md](file:///C:/Users/lei.hsu/antigravity-workspace/osaka-travel-plan/video_analyses/15_OMO7_Night_Event_Guide.md) | **OMO7 大阪 PIKAPIKA NIGHT** (住客獨家每晚免費章魚燒/精釀啤酒/甜點/夜市攤位遊戲) |
 
 ---
 

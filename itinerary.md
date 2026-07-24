@@ -1,7 +1,8 @@
 # 🗓️ 大阪自由行 - 6天5夜客製化行程規劃 (2026/08/06 - 08/11)
 
 > 👥 **同行人數**：成人 2 人 ＋ 兒童 1 人 (7~11歲)  
-> 🏨 **全程住宿**：[OMO7 大阪 by 星野集團](file:///C:/Users/lei.hsu/antigravity-workspace/osaka-travel-plan/accommodation.md)（鄰近南海電鐵/JR 新今宮站）
+> 🏨 **全程住宿**：[OMO7 大阪 by 星野集團](file:///C:/Users/lei.hsu/antigravity-workspace/osaka-travel-plan/accommodation.md)（鄰近南海電鐵/JR 新今宮站）  
+> 💡 **🏨 OMO7 住客獨家夜間備忘錄**：[15_OMO7_Night_Event_Guide.md](file:///C:/Users/lei.hsu/antigravity-workspace/osaka-travel-plan/video_analyses/15_OMO7_Night_Event_Guide.md)（每晚 19:15～22:00 在 1F 宮川花園草坪舉辦 **PIKAPIKA NIGHT**！住客憑房卡免費享用現做章魚燒、精釀啤酒/冷飲、季節甜點與夜市彈珠/射擊遊戲，晚間回飯店放鬆首選！）
 
 ---
 
