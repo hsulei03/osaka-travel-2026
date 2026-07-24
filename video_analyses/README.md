@@ -23,6 +23,7 @@
 | **13** | [13_ACE_Luggage_Jolly2_Guide.md](file:///C:/Users/lei.hsu/antigravity-workspace/osaka-travel-plan/video_analyses/13_ACE_Luggage_Jolly2_Guide.md) | **ACE Jolly2 可擴充行李箱** (日本第一包袋品牌 ACE/海外限定擴充型號與大阪專櫃地圖) |
 | **14** | [14_Canele_du_JAPON_Guide.md](file:///C:/Users/lei.hsu/antigravity-workspace/osaka-travel-plan/video_analyses/14_Canele_du_JAPON_Guide.md) | **カヌレ堂 CANELÉ du JAPON 長堀橋店** (大阪超人氣日系迷你可麗露外帶專賣店/順路採購點) |
 | **15** | [15_OMO7_Night_Event_Guide.md](file:///C:/Users/lei.hsu/antigravity-workspace/osaka-travel-plan/video_analyses/15_OMO7_Night_Event_Guide.md) | **OMO7 大阪 PIKAPIKA NIGHT** (住客獨家每晚免費章魚燒/精釀啤酒/甜點/夜市攤位遊戲) |
+| **16** | [16_Child_ICOCA_Buying_Guide.md](file:///C:/Users/lei.hsu/antigravity-workspace/osaka-travel-plan/video_analyses/16_Child_ICOCA_Buying_Guide.md) | **JR 綠色窗口購買兒童 ICOCA 卡全攻略** (新手爸媽必看/6~11歲兒童半價車資卡申辦指南) |
 
 ---
 

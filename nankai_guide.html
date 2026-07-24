@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🚆 南海電鐵 Rapi:t 機場買票與搭乘圖解全攻略 🎫｜大阪自由行</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Zen+Maru+Gothic:wght@400;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-cream: #fffdf5;
+      --card-bg: #ffffff;
+      --primary-red: #e11d48;
+      --soft-yellow: #fef08a;
+      --soft-blue: #bae6fd;
+      --soft-red: #fecdd3;
+      --text-dark: #374151;
+      --border-red: #fda4af;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Zen Maru Gothic', 'Fredoka', sans-serif;
+      background-color: var(--bg-cream);
+      color: var(--text-dark);
+      line-height: 1.6;
+      padding-bottom: 80px;
+      background-image: radial-gradient(#fecdd3 1.5px, transparent 1.5px);
+      background-size: 24px 24px;
+    }
+
+    /* Header Banner */
+    .hero-header {
+      background: linear-gradient(135deg, #e11d48 0%, #f43f5e 50%, #be123c 100%);
+      padding: 45px 20px 35px;
+      text-align: center;
+      color: #ffffff;
+      border-bottom: 6px dashed #ffffff;
+      box-shadow: 0 8px 25px rgba(225, 29, 72, 0.35);
+      border-radius: 0 0 35px 35px;
+      position: relative;
+    }
+
+    .hero-avatar {
+      font-size: 3.2rem;
+      margin-bottom: 8px;
+      animation: float 2.5s ease-in-out infinite;
+      display: inline-block;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+
+    .hero-title {
+      font-size: 2.2rem;
+      font-weight: 900;
+      text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.2);
+      margin-bottom: 8px;
+    }
+
+    .hero-subtitle {
+      font-size: 1.1rem;
+      font-weight: 700;
+      opacity: 0.95;
+      margin-bottom: 20px;
+    }
+
+    .nav-top-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #ffffff;
+      color: #be123c;
+      padding: 10px 22px;
+      border-radius: 30px;
+      font-size: 1rem;
+      font-weight: 900;
+      text-decoration: none;
+      box-shadow: 3px 3px 0px #881337;
+      transition: all 0.2s ease;
+    }
+
+    .nav-top-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 5px 5px 0px #881337;
+      background: #fef08a;
+      color: #854d0e;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 25px 16px;
+    }
+
+    /* Key Summary Box */
+    .summary-card {
+      background: linear-gradient(135deg, #fff1f2 0%, #ffe4e6 100%);
+      border: 3px solid #fda4af;
+      border-radius: 24px;
+      padding: 22px;
+      margin-bottom: 35px;
+      box-shadow: 4px 4px 0px #f43f5e;
+    }
+
+    .summary-title {
+      font-size: 1.25rem;
+      font-weight: 900;
+      color: #9f1239;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .summary-body {
+      font-size: 1rem;
+      color: #881337;
+      font-weight: 700;
+      line-height: 1.7;
+    }
+
+    /* Step Timeline Cards */
+    .section-title {
+      font-size: 1.4rem;
+      font-weight: 900;
+      color: #881337;
+      margin: 35px 0 18px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .step-card {
+      background: var(--card-bg);
+      border: 3px solid #fecdd3;
+      border-radius: 24px;
+      padding: 22px;
+      margin-bottom: 25px;
+      box-shadow: 4px 4px 0px #f43f5e;
+      display: grid;
+      grid-template-columns: 1fr 340px;
+      gap: 20px;
+      align-items: center;
+    }
+
+    @media (max-width: 768px) {
+      .step-card {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .step-badge {
+      display: inline-block;
+      background: #e11d48;
+      color: #ffffff;
+      font-size: 0.95rem;
+      font-weight: 900;
+      padding: 4px 14px;
+      border-radius: 14px;
+      margin-bottom: 10px;
+      box-shadow: 2px 2px 0px #881337;
+    }
+
+    .step-title {
+      font-size: 1.2rem;
+      font-weight: 900;
+      color: #881337;
+      margin-bottom: 8px;
+    }
+
+    .step-desc {
+      font-size: 0.98rem;
+      color: #4b5563;
+      font-weight: 700;
+      line-height: 1.7;
+    }
+
+    .step-img-wrapper {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 2px solid #fda4af;
+      box-shadow: 3px 3px 0px #f43f5e;
+      background: #f8fafc;
+    }
+
+    .step-img-wrapper img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+
+    .step-img-wrapper:hover img {
+      transform: scale(1.03);
+    }
+
+    .img-caption {
+      background: rgba(225, 29, 72, 0.9);
+      color: #ffffff;
+      font-size: 0.85rem;
+      font-weight: 900;
+      padding: 4px 10px;
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      text-align: center;
+    }
+
+    .dad-tip {
+      background: #f0fdf4;
+      border: 2px dashed #4ade80;
+      border-radius: 16px;
+      padding: 12px 16px;
+      margin-top: 10px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: #166534;
+    }
+
+    .footer {
+      text-align: center;
+      color: #881337;
+      font-size: 0.95rem;
+      font-weight: 900;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Header -->
+  <div class="hero-header">
+    <div class="hero-avatar">🚆 🎫 🛬 🏨</div>
+    <h1 class="hero-title">南海電鐵 Rapi:t 買票與搭乘圖解指南</h1>
+    <div class="hero-subtitle">關西機場 (KIX T1) ➔ 直達 【新今宮站】(OMO7 大阪) 實景對照說明</div>
+    <a href="index.html" class="nav-top-btn">⬅️ 返回 2026 大阪自由行主行程 (index.html)</a>
+  </div>
+
+  <div class="container">
+
+    <!-- Summary Box -->
+    <div class="summary-card">
+      <div class="summary-title">
+        📍 關西機場至 OMO7 飯店交通速覽
+      </div>
+      <div class="summary-body">
+        • <b>搭乘車種</b>：南海電鐵 特急 Rapi:t（深藍色復古高科技鐵甲武士電車）<br>
+        • <b>下車車站</b>：【新今宮站】（出站北出口對面即達 OMO7 大阪飯店）<br>
+        • <b>行車時間</b>：約 <b>37 分鐘直達</b>（全車對號指定席，有行李放置架）<br>
+        • <b>關鍵指標</b>：出關後上 2 樓走連通道，認明 <b>🔴 紅色南海電鐵 (Nankai Line)</b> 標示！<br>
+        • 🧒 <b>7 歲兒童 ICOCA 申辦提示</b>：在買大人車票的同時，攜帶小孩護照至正對面 <b>🔵 JR 綠色窗口</b> 申辦「こども ICOCA」（2,000 日圓，全程電車地圖公車扣款自動半價！）。
+      </div>
+    </div>
+
+    <!-- Section 1 -->
+    <h2 class="section-title">🚶 第一階段：出關 ➔ 走向車站與售票處</h2>
+
+    <!-- Step 1 -->
+    <div class="step-card">
+      <div>
+        <span class="step-badge">圖解 01</span>
+        <h3 class="step-title">出關後搭乘電扶梯上 2 樓連通道</h3>
+        <p class="step-desc">
+          在關西機場第一航廈 (KIX T1) 1 樓入境大廳領完行李後，跟隨「電車 / Railway」指標搭乘電扶梯上 2 樓，跨越「機場車站連通道」前往電車大廳。
+        </p>
+      </div>
+      <div class="step-img-wrapper">
+        <img src="osakaimage/12.jpg" alt="關西機場2樓車站連通道">
+        <div class="img-caption">📸 實景對照：關西機場 2 樓連通道入口</div>
+      </div>
+    </div>
+
+    <!-- Step 2 -->
+    <div class="step-card">
+      <div>
+        <span class="step-badge">圖解 02</span>
+        <h3 class="step-title">抵達車站大廳：認明🔴紅色南海電鐵</h3>
+        <p class="step-desc">
+          過連通道後，正對面即為<b>南海電鐵售票處與自動售票機</b>。<br>
+          🔴 <b>紅色標示區</b>：南海電鐵 (Nankai Line)<br>
+          🔵 <b>藍色標示區</b>：JR 電車
+        </p>
+      </div>
+      <div class="step-img-wrapper">
+        <img src="osakaimage/13.jpg" alt="南海電鐵售票處與自動售票機全景">
+        <div class="img-caption">📸 實景對照：南海電鐵 Ticket Office 售票區全景</div>
+      </div>
+    </div>
+
+    <!-- Section 2 -->
+    <h2 class="section-title">🎟️ 第二階段：觸控自動售票機操作步驟</h2>
+
+    <!-- Step 3 -->
+    <div class="step-card">
+      <div>
+        <span class="step-badge">步驟 01</span>
+        <h3 class="step-title">切換繁體中文介面</h3>
+        <p class="step-desc">
+          走到紅色南海電鐵自動售票機前，點選螢幕右上角的 <b>Language (語言)</b> 按鈕，選擇 <b>【繁體中文】</b>。
+        </p>
+      </div>
+      <div class="step-img-wrapper">
+        <img src="osakaimage/1.jpg" alt="語言選擇畫面">
+        <div class="img-caption">📸 螢幕畫面：選擇 Language 繁體中文</div>
+      </div>
+    </div>
+
+    <!-- Step 4 -->
+    <div class="step-card">
+      <div>
+        <span class="step-badge">步驟 02</span>
+        <h3 class="step-title">選擇票種【特急券 / 乘車券】</h3>
+        <p class="step-desc">
+          在主選單畫面中，點選 <b>【特急券 / 乘車券】</b> 或 <b>【Rapi:t 特急專區】</b> 按鈕。
+        </p>
+      </div>
+      <div class="step-img-wrapper">
+        <img src="osakaimage/2.jpg" alt="票種選擇畫面">
+        <div class="img-caption">📸 螢幕畫面：點選特急券與劃位購票</div>
+      </div>
+    </div>
+
+    <!-- Step 5 -->
+    <div class="step-card">
+      <div>
+        <span class="step-badge">步驟 03</span>
+        <h3 class="step-title">選擇目的地【新今宮站】</h3>
+        <p class="step-desc">
+          點選目的地車站 <b>【新今宮 Shin-Imamiya】</b>（如需前往難波則選 Namba）。票價已自動包含乘車車資與特急劃位費。
+        </p>
+      </div>
+      <div class="step-img-wrapper">
+        <img src="osakaimage/3.jpg" alt="目的地車站選擇畫面">
+        <div class="img-caption">📸 螢幕畫面：選擇目的地「新今宮」</div>
+      </div>
+    </div>
+
+    <!-- Step 6 -->
+    <div class="step-card">
+      <div>
+        <span class="step-badge">步驟 04</span>
+        <h3 class="step-title">選擇搭乘發車班次</h3>
+        <p class="step-desc">
+          螢幕會列出最新發車的 Rapi:t 班次列表與剩餘空位狀況，選擇時間最適合的一班車。
+        </p>
+      </div>
+      <div class="step-img-wrapper">
+        <img src="osakaimage/4.jpg" alt="班次時間選擇畫面">
+        <div class="img-caption">📸 螢幕畫面：選擇最新 Rapi:t 班次</div>
+      </div>
+    </div>
+
+    <!-- Step 7 -->
+    <div class="step-card">
+      <div>
+        <span class="step-badge">步驟 05</span>
+        <h3 class="step-title">選擇座席等級</h3>
+        <p class="step-desc">
+          選擇 <b>【標準席 Regular Seat】</b> 或 <b>【商務席 Super Seat】</b>。一般標準席座位已非常寬敞。
+        </p>
+      </div>
+      <div class="step-img-wrapper">
+        <img src="osakaimage/5.jpg" alt="座席等級選擇畫面">
+        <div class="img-caption">📸 螢幕畫面：選擇標準席或商務席</div>
+      </div>
+    </div>
+
+    <!-- Step 8 -->
+    <div class="step-card">
+      <div>
+        <span class="step-badge">步驟 06</span>
+        <h3 class="step-title">選擇搭乘人數</h3>
+        <p class="step-desc">
+          選擇同行的大人人數與兒童人數（7歲孩子請選小兒票）。
+        </p>
+      </div>
+      <div class="step-img-wrapper">
+        <img src="osakaimage/6.jpg" alt="人數選擇畫面">
+        <div class="img-caption">📸 螢幕畫面：設定大人與兒童人數</div>
+      </div>
+    </div>
+
+    <!-- Step 9 -->
+    <div class="step-card">
+      <div>
+        <span class="step-badge">步驟 07</span>
+        <h3 class="step-title">選擇座位偏好 (窗側/通道側)</h3>
+        <p class="step-desc">
+          可選擇偏好的座位位置（如窗邊 Window 或走道 Aisle），或讓系統自動指派相鄰座位。
+        </p>
+      </div>
+      <div class="step-img-wrapper">
+        <img src="osakaimage/7.jpg" alt="座位位置偏好選擇">
+        <div class="img-caption">📸 螢幕畫面：選擇相鄰座位與窗側</div>
+      </div>
+    </div>
+
+    <!-- Step 10 -->
+    <div class="step-card">
+      <div>
+        <span class="step-badge">步驟 08</span>
+        <h3 class="step-title">明細確認 ➔ 投幣/刷卡付款</h3>
+        <p class="step-desc">
+          確認螢幕上的票價金額無誤後，投入日圓現金、信用卡或感應付款。
+        </p>
+      </div>
+      <div class="step-img-wrapper">
+        <img src="osakaimage/8.jpg" alt="購票明細與金額確認">
+        <div class="img-caption">📸 螢幕畫面：核對購票總金額與明細</div>
+      </div>
+    </div>
+
+    <!-- Step 11 -->
+    <div class="step-card">
+      <div>
+        <span class="step-badge">步驟 09</span>
+        <h3 class="step-title">完成付款</h3>
+        <p class="step-desc">
+          投幣或刷卡完成付款，系統開始印票與找零。
+        </p>
+      </div>
+      <div class="step-img-wrapper">
+        <img src="osakaimage/9.jpg" alt="付款完成與印票">
+        <div class="img-caption">📸 螢幕畫面：顯示付款成功與退票口</div>
+      </div>
+    </div>
+
+    <!-- Step 12 -->
+    <div class="step-card">
+      <div>
+        <span class="step-badge">步驟 10</span>
+        <h3 class="step-title">領取實體車票 (共 2 張)</h3>
+        <p class="step-desc">
+          自取票口取回 **【乘車券 ＋ 特急券 (劃位券)】** 實體車票。過閘門時需兩張一同使用。
+        </p>
+      </div>
+      <div class="step-img-wrapper">
+        <img src="osakaimage/10.jpg" alt="領取實體車票">
+        <div class="img-caption">📸 實景對照：取回乘車券與特急劃位券</div>
+      </div>
+    </div>
+
+    <!-- Section 3 -->
+    <h2 class="section-title">🚉 第三階段：過剪票閘門 ➔ 月台搭車</h2>
+
+    <!-- Step 13 -->
+    <div class="step-card">
+      <div>
+        <span class="step-badge">圖解 11</span>
+        <h3 class="step-title">過紅色剪票口 ➔ 下 1/2號月台搭乘 Rapi:t</h3>
+        <p class="step-desc">
+          1. 走向售票機正對面的<b>🔴 紅色南海剪票閘門</b>。<br>
+          2. 將乘車券與特急券兩張疊放投入閘門（或掃描 QR Code），<b>過閘門後務必取回票券</b>。<br>
+          3. 搭乘電扶梯下至 1號/2號月台，對照車票上的車廂與座位對號入座。<br>
+          4. 車程 37 分鐘直達【新今宮站】，北出口出來即達 OMO7 飯店！
+        </p>
+        <div class="dad-tip">
+          💡 <b>爸爸愛的提醒</b>：車廂門口設有行李專用存放架與密碼鎖，推大行李也完全不擔心！
+        </div>
+      </div>
+      <div class="step-img-wrapper">
+        <img src="osakaimage/11.jpg" alt="紅色剪票口與月台搭車">
+        <div class="img-caption">📸 實景對照：紅色南海剪票閘門與過閘方式</div>
+      </div>
+    </div>
+
+    <div class="footer">
+      🚆 南海電鐵 Rapi:t 買票與搭乘圖解全攻略 ｜ 2026 大阪冒險之旅 🌸
+    </div>
+
+  </div>
+</body>
+</html>

@@ -6,9 +6,57 @@
 
 | 交通工具 | 目的地 | 乘車時間 | 適合對象與優點 |
 | :--- | :--- | :--- | :--- |
-| **南海電鐵 特急 Rapi:t** | 難波 (Namba) | 約 38 分鐘 | 住在難波/心齋橋/日本橋首選，舒適快速 |
+| **南海電鐵 特急 Rapi:t** | 難波 (Namba) / 新今宮 (Shin-Imamiya) | 約 37~38 分鐘 | 住在難波/心齋橋/OMO7新今宮首選，全車指定席，舒適快速 |
 | **JR 特急 HARUKA** | 天王寺 / 梅田(大阪) / 京都 | 約 35~50 分鐘 | 住在梅田、天王寺或直接前往京都的首選 |
 | **利木津巴士 (Limousine Bus)** | 梅田 / 心齋橋 / 飯店直達 | 約 50~60 分鐘 | 行李多、不想在電車轉乘者的便利選擇 |
+
+---
+
+## 🎟️ 南海電鐵 特急 Rapi:t 買票與搭乘全攻略 (圖解 13 步驟)
+
+> 💡 *實體圖片對照：已將 `https://leooooooo121.github.io/schedule/osaka.html` 買票圖解下載至本地專案 [osakaimage/](file:///C:/Users/lei.hsu/antigravity-workspace/osaka-travel-plan/osakaimage/)*
+
+### 🚶 第一階段：關西機場 (KIX T1) 出關與走向車站
+1. **前往 2 樓連通道**：關西機場 1 航廈入境大廳出關後，搭乘電扶梯或電梯上 **2 樓**。
+2. **跨越機場連通道**：沿著標示走向「關西機場車站 (Kansai-Airport Station)」。
+3. **認明紅色區域 (Nankai Line)**：
+   * 🔴 **紅色標示** ➔ **南海電鐵 (Nankai Railway)**（搭乘 Rapi:t 直達新今宮/難波）
+   * 🔵 **藍色標示** ➔ **JR 電鐵**（HARUKA / 關空快速）
+
+---
+
+### 🎟️ 第二階段：自動售票機操作與買票步驟
+正對面即為南海電鐵自動售票機與人工售票窗口（Nankai Ticket Information）。
+
+* **Step 1 語言切換**：點選自動售票機螢幕右上角 `Language` ➔ 選擇 **【繁體中文】**。
+* **Step 2 選擇票種**：點選 **【特急券 / 乘車券】** 或 **【Rapi:t 特急】** 專區。
+* **Step 3 選擇目的地**：點選目的地 **【新今宮 Shin-Imamiya】**（或難波 Namba）。
+* **Step 4 選擇搭乘班次**：螢幕會顯示最新發車的 Rapi:t 班次列表，選擇適合的時間。
+* **Step 5 選擇車廂與座席**：
+  * **標準席 (Regular Seat)**：一般對號座，極舒適。
+  * **商務席 (Super Seat)**：加價升級更寬敞座位。
+* **Step 6 選擇人數**：選擇大人與兒童人數（7歲兒童選小兒票）。
+* **Step 7 付款與領取票券**：
+  * 投入日圓現金、信用卡或感應卡付款。
+  * 領取 **【乘車券 ＋ 特急券 (劃位券)】** 實體票。
+  * 💡 *線上預購提醒*：若已在 Klook/KKday 或南海官網預購 QR Code，可至售票機掃碼劃位或人工窗口兌換。
+
+---
+
+### 🚉 第三階段：過剪票口與月台搭車
+1. **走向紅色 Nankai 剪票口**：在售票機正對面的 **紅色 Nankai 剪票閘門**。
+2. **投入驗票機**：將乘車券與特急券兩張票一同放入閘門口（或掃描 QR Code），通過後**記得取回車票**。
+3. **下月台搭車**：搭乘電扶梯下至 **1號 / 2號月台**。
+4. **對號入座**：認明深藍色復古鐵甲武士造型的 **Rapi:t 電車**，對照車票上車廂號碼 (Car No.) 與座位號 (Seat No.) 入座。
+5. **抵達目的地**：乘車約 **37 分鐘直達【新今宮站】**，北出口出來右手邊即達 **OMO7 大阪飯店**！
+
+---
+
+### 🖼️ 買票實景圖片對照清單 (本地圖片連結)
+
+* 📸 [12.jpg 入境2樓連通道](file:///C:/Users/lei.hsu/antigravity-workspace/osaka-travel-plan/osakaimage/12.jpg)
+* 📸 [13.jpg 南海售票處全景](file:///C:/Users/lei.hsu/antigravity-workspace/osaka-travel-plan/osakaimage/13.jpg)
+* 📸 [1.jpg~11.jpg 自動售票機操作步驟圖](file:///C:/Users/lei.hsu/antigravity-workspace/osaka-travel-plan/osakaimage/1.jpg) (含語言選擇、選站、選座、付款、過閘門)
 
 ---
 
