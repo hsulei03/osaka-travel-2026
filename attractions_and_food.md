@@ -62,4 +62,7 @@
 * 🥩 **燒肉 & 和牛 (Yakiniku)**：Mの燒肉、燒肉力丸。
 * 🍲 **壽喜燒 (Sukiyaki)**：**鶴屋壽喜燒** (黑門市場/日本橋旁，極推薦午餐商業套餐)。
 * 🥞 **大阪燒 / 廣島燒 (Okonomiyaki)**：**千房 千日前店**（必坐吧台看美乃滋拉花）、味乃家、美津の (Mizuno)。
-* 🍰 **人氣甜點 / 咖啡**：**grenier Umeda (グルニエ)**（梅田 Hankyu Grand Building 1F，超人氣爆餡烤布蕾千層酥）、**カヌレ堂 CANELÉ du JAPON 長堀橋店**（南船場日系超人氣迷你可麗露專賣店）、`% ARABICA` 咖啡。
+* 🍰 **人氣甜點 / 咖啡**：**grenier Umeda (グルニエ)**（梅田 Hankyu Grand Building 1F，超人氣爆餡烤布蕾千層酥）、**カヌレ堂 CANELÉ du JAPON 長堀橋店**（南船場日系超人氣迷你可麗露專賣店）、**OSA COFFEE Parks**（大阪城公園內，超夯中崎町咖啡名店分店，招牌硬布丁加冰淇淋 ＆ 手沖拿鐵）、`% ARABICA` 咖啡。
+
+* 🍞 **烘焙麵包 / 點心**：**CASCADE なんばマルイ店**（難波 MARUI B1F，採購人氣 No.1 麥芽核桃麵包 モルトくるみパン）。
+
